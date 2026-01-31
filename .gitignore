@@ -1,0 +1,9 @@
+# Voicepeak installer and downloaded files
+voicepeak-downloader-linux64
+Voicepeak-linux64.zip
+
+# Extracted Voicepeak application
+Voicepeak/
+
+# Nix build output
+result
